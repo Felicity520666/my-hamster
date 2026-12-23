@@ -11,15 +11,35 @@
             font-weight:600;
         }
 
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap:15px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
         .next-btn {
             position: fixed;
             bottom : 20px;
             right: 20px;
 
         }
+
+        .back-btn {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+        }
     </style>
 </head>
 <body>
+    <h1>you can see hamster images in this page</h1>
     
 </body>
 </html>
