@@ -1,7 +1,9 @@
 # my hamster
 This is a website about hamster!
+![home page](img.png)
 ## how to play
 see hamster pictures and learn about hamsters!!!^_^
+press next to go to the next page and press back to go back.
 ## pages
 page1/home page:is the first page of the website.
 page2:you can see hamster pictures.
